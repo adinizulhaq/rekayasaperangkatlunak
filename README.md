@@ -33,6 +33,7 @@ Sistem ini dibangun menggunakan teknologi berikut:
 rekayasaperangkatlunak/
 ├── SRS/                # Dokumentasi Spesifikasi Kebutuhan Perangkat Lunak
 ├── UML/                # File diagram perancangan sistem (Unified Modeling Language)
+├── UI UX/              # Desain UI/UX website
 └── README.md           # Dokumentasi utama proyek
 ```
 
