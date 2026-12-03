@@ -23,6 +23,7 @@ Sistem ini dibangun menggunakan teknologi berikut:
 * **Dokumentasi & Desain:**
   * `SRS/` : Dokumen *Software Requirements Specification* lengkap.
   * `UML/` : Diagram alur sistem (Use Case, Activity, Class Diagram, dll.).
+  * `UI UX/ : Desain UI/UX website https://www.figma.com/design/HIZw4jVTOjWMeDZNR621yv/Desain-website-RPL?t=nL71pIkrhS7hS0Mg-1
 
 ---
 
