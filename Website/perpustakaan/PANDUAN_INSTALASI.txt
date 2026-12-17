@@ -1,0 +1,120 @@
+PANDUAN PEMULIHAN DAN INSTALASI - SISTEM INFORMASI PERPUSTAKAAN
+================================================================
+
+ISI PAKET
+---------
+- Source code Laravel dan seluruh halaman Blade.
+- Login, register, logout, role admin/pengguna.
+- Dashboard admin dan dashboard pengguna.
+- Katalog buku, pencarian, filter kategori, dan detail buku.
+- CRUD buku dan kategori, termasuk upload sampul.
+- Pengajuan peminjaman, persetujuan/penolakan admin, peminjaman aktif,
+  pencatatan admin yang memproses, dan pengembalian buku.
+- SweetAlert, Font Awesome, logo, favicon, dan aset sampul contoh.
+- Migration dan seeder database.
+
+PERSYARATAN
+-----------
+1. XAMPP dengan PHP 8.3 atau lebih baru (project ini memakai Laravel 13).
+2. Composer.
+3. Node.js dan npm.
+4. MySQL/MariaDB aktif dari XAMPP.
+
+INSTALASI DI WINDOWS / XAMPP
+---------------------------
+1. Ekstrak folder project "perpustakaan" ke lokasi kerja, misalnya:
+   C:\\xampp\\htdocs\\perpustakaan
+
+2. Jalankan XAMPP Control Panel, aktifkan Apache dan MySQL.
+
+3. Buat database kosong melalui phpMyAdmin:
+   Nama database: perpustakaan
+   Collation yang disarankan: utf8mb4_unicode_ci
+
+4. Buka Command Prompt/Terminal pada folder project:
+   cd C:\\xampp\\htdocs\\perpustakaan
+
+5. Install dependency PHP:
+   composer install
+
+6. Buat file environment:
+   copy .env.example .env
+
+7. Pastikan bagian database di file .env seperti berikut
+   (sesuaikan username/password MySQL jika berbeda):
+
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=perpustakaan
+   DB_USERNAME=root
+   DB_PASSWORD=
+
+8. Buat application key:
+   php artisan key:generate
+
+9. Buat tabel dan data awal:
+   php artisan migrate --seed
+
+   Perintah ini ditujukan untuk database baru/kosong. Jangan menjalankan
+   migrate:fresh pada database yang berisi data penting karena akan menghapus
+   seluruh tabel.
+
+10. Buat symbolic link untuk sampul buku:
+    php artisan storage:link
+
+11. Install dependency frontend dan bangun aset:
+    npm install
+    npm run build
+
+12. Jalankan aplikasi:
+    php artisan serve
+
+13. Buka browser:
+    http://127.0.0.1:8000
+
+AKUN ADMIN AWAL
+---------------
+Email    : admin@perpustakaan.test
+Password : Admin123!
+
+Segera ubah password setelah login. Akun pengguna biasa dapat dibuat melalui
+halaman Register. Pendaftaran baru otomatis memakai role "user".
+
+MENU ADMIN
+----------
+- Dashboard
+- Peminjaman
+- Peminjam Aktif
+- Buku
+- Kategori
+- Pengguna
+
+Catatan: "Peminjam Aktif" adalah halaman peminjaman yang sudah disetujui dan
+belum dikembalikan (route admin.borrowings.active). "Pengguna" adalah daftar
+akun pengguna (route admin.users.index). Keduanya merupakan halaman berbeda.
+
+PENYIMPANAN SAMPUL
+------------------
+File sampul tersimpan pada storage/app/public/covers.
+URL publiknya menggunakan storage/covers setelah menjalankan:
+php artisan storage:link
+
+JIKA ASET / CACHE BERMASALAH
+----------------------------
+Jalankan:
+php artisan optimize:clear
+php artisan storage:link
+npm run build
+
+CATATAN DATABASE
+----------------
+ZIP ini berisi struktur database melalui migration dan data awal melalui
+seeder, bukan salinan database MySQL lama. Data pengguna, transaksi, dan buku
+pribadi dari database laptop yang hilang tidak dapat dipulihkan dari source
+code saja. Jika masih memiliki export .sql, import ke database perpustakaan.
+
+VERSI PHP
+---------
+composer.json mensyaratkan PHP ^8.3 dan Laravel ^13.17. Pastikan terminal
+menggunakan PHP XAMPP versi 8.3 atau lebih baru (cek dengan: php -v).
