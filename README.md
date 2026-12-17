@@ -11,7 +11,7 @@
 
 ## ✨ Ringkasan Proyek
 
-Aplikasi ini dirancang untuk mempermudah pengelolaan perpustakaan berbasis web—mulai dari pendataan koleksi buku dan anggota hingga pencatatan transaksi peminjaman dan pengembalian secara terpusat.
+Aplikasi ini dirancang untuk mempermudah pengelolaan perpustakaan berbasis web, mulai dari pendataan koleksi buku dan anggota hingga pencatatan transaksi peminjaman dan pengembalian secara terpusat.
 
 ### Fitur Utama
 - **📖 Katalog & Data Buku** — Pengelolaan informasi buku, ketersediaan stok, dan pencarian koleksi.
