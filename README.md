@@ -5,25 +5,28 @@
 ![Frontend](https://img.shields.io/badge/Frontend-Blade%20%7C%20Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-MySQL%20%2F%20MariaDB-4479A1?style=flat&logo=mysql&logoColor=white)
 
-Dokumentasi analisis, perancangan sistem, desain antarmuka, dan implementasi aplikasi web *Sistem Manajemen Peminjaman Buku Perpustakaan* untuk mata kuliah *Rekayasa Perangkat Lunak*.
+Dokumentasi analisis kebutuhan, perancangan sistem, desain antarmuka, laporan pengujian, serta implementasi aplikasi web **Sistem Manajemen Peminjaman Buku Perpustakaan** untuk mata kuliah *Rekayasa Perangkat Lunak*.
+
+---
 
 ## ✨ Ringkasan Proyek
 
-Aplikasi ini dirancang untuk mempermudah pengelolaan perpustakaan berbasis web, mulai dari pendataan koleksi buku dan anggota hingga pencatatan transaksi peminjaman dan pengembalian secara terpusat.
+Aplikasi ini dirancang untuk mempermudah pengelolaan perpustakaan berbasis web secara terpusat—mulai dari pendataan koleksi buku dan anggota, hingga pencatatan transaksi peminjaman dan pengembalian buku.
 
 ## 🚀 Fitur Utama
 
 - **📖 Katalog & Data Buku** — Pengelolaan informasi buku, ketersediaan stok, dan pencarian koleksi.
 - **👥 Manajemen Anggota & Akses** — Pengaturan akun pengguna/anggota serta alur autentikasi sistem.
-- **🔄 Sirkulasi Peminjaman & Pengembalian** — Pencatatan peminjaman, batas waktu, dan pengembalian buku.
+- **🔄 Sirkulasi Peminjaman & Pengembalian** — Pencatatan transaksi peminjaman, batas waktu, dan pengembalian buku.
 
 ## 🗂️ Navigasi Repository
 
 | Direktori | Peran dalam Proyek |
-| --- | --- |
+| :--- | :--- |
 | `SRS/` | Dokumen *Software Requirements Specification* & analisis kebutuhan |
 | `UML/` | Pemodelan sistem (*Use Case*, *Activity*, *Sequence*, *Class Diagram*, dll.) |
-| `UI UX/` | Rancangan antarmuka, alur pengguna, dan aset desain UI/UX |
+| `UI UX/` | Rancangan antarmuka, tautan desain Figma, alur pengguna, dan aset UI/UX |
+| `Testing/` | Laporan pengujian sistem (*Black Box* & *White Box Testing*) |
 | `Website/perpustakaan/` | Implementasi aplikasi web berbasis Laravel |
 
 ## 🛠️ Stack & Teknologi
@@ -31,6 +34,8 @@ Aplikasi ini dirancang untuk mempermudah pengelolaan perpustakaan berbasis web, 
 - **Backend:** Laravel (PHP)
 - **Frontend:** Blade Template, CSS/JS, Vite
 - **Database:** MySQL / MariaDB
+
+---
 
 ## 💻 Panduan Instalasi Lokal (Development)
 
